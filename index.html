@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashaf-protfolio
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gravitas+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(0, 0, 34);
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 80px;
+            background-color: rgb(9, 9, 58);
+
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        nav ul li {
+            list-style: none;
+
+            margin: 0 23px;
+
+            color: white;
+        }
+
+        nav ul li a {
+
+            text-decoration: none;
+            color: white;
+        }
+
+        nav ul li a:hover {
+            font-family: Poppins;
+            font-size: 1.07rem;
+            color: rgb(130, 130, 231);
+        }
+
+        .left {
+            font-size: 1.5rem;
+            font-weight: bolder;
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            margin: 123px 0;
+
+        }
+
+        .firstsection>div {
+            width: 40%;
+            font-size: 50px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 500;
+            font-style: normal;
+
+        }
+
+        .firstsection p {
+            font-size: 24px;
+            margin: 20px;
+        }
+
+        .leftsection {
+
+            font-size: 3rem;
+            margin-top: 70px;
+        }
+
+        .rightsection img {
+            width: 80%;
+
+            margin: 50px 0;
+        }
+
+        .purple {
+            color: blueviolet;
+        }
+
+        #element {
+            color: blueviolet;
+        }
+
+        /* past experience ki styling  */
+        .secondsection {
+            max-width: 80vw;
+
+            margin: auto;
+        }
+
+        .secondsection h1 {
+            font-size: 3rem;
+        }
+
+        main hr {
+            border: 0;
+            height: 1px;
+            background-color: blueviolet;
+            margin: 60px 90px;
+        }
+
+        .box {
+            border: 0;
+            height: 1px;
+            background-color: gray;
+            margin: 20px 0;
+            display: flex;
+            width: 50p0x;
+            justify-content: space-evenly;
+            /* align-items: center; */
+
+        }
+
+        .secondsection p {
+            font-size: 24px;
+            font-weight: 500;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .secondsection .vertical {
+            height: 500px;
+            width: 1px;
+            border: 0;
+            background-color: white;
+            margin: 0 20px;
+
+        }
+
+        .image-top {
+            width: 193px;
+            position: relative;
+        }
+
+        .vertical-title {
+            font-size: 24px;
+            font-weight: 500;
+            margin-top: 25px;
+            font-family: "Poppins", sans-serif;
+
+        }
+
+        .vertical-desc {
+            position: relative;
+            width: 90%;
+            color: white;
+            font-size: 17px;
+            font-weight: 500;
+            font-family: "Poppins", sans-serif;
+
+        }
+
+        .vertical-desc a {
+            text-decoration: none;
+            color: white;
+        }
+
+        #diet-desc {
+            width: 19%;
+
+        }
+
+        #thirdsection {
+            margin-top: 600px;
+        }
+
+        #tech {
+            font-size: 20px;
+
+        }
+
+        #about {
+            font-size: 20px;
+            width: 100%
+        }
+
+        #tech-heading {
+            font-size: 2.5rem;
+            margin-top: 70px
+        }
+
+        .rightsection ul li {
+            list-style-type: none;
+        }
+
+        #contactwaliline {
+
+            position: relative;
+            top: 500px;
+
+        }
+
+        .contact-icons a {
+            color: white;
+        }
+
+        .picture {
+            width: 150px;
+            height: 450px;
+            border-radius: 50%;
+            object-fit: cover;
+            border-radius: 50%;
+            aspect-ratio: 1 / 1;
+        }
+
+        .list {
+            margin-top: 30px;
+        }
+
+        #contact {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        #contact h2 {
+            margin-bottom: 10px;
+        }
+
+        #contact p {
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        .contact-icons a {
+            font-size: 32px;
+            margin: 0 15px;
+            color: white;
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .contact-icons a:hover {
+            transform: translateY(-5px);
+            color: gray;
+        }
+        .contact-pad{
+            margin-top: 0px;
+            margin-left: ;
+            position: relative;
+            top: 0px;
+        }
+
+        #contact {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+#contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+#contact p {
+  margin-bottom: 25px;
+  font-size: 1rem;
+  color: #ddd;
+}
+
+.contact-icons a {
+  font-size: 30px;
+  margin: 0 15px;
+  color: white;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-icons a:hover {
+  transform: translateY(-5px);
+  color: gray;
+}
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Kashaf's portfolio</div>
+            <div class="right">
+                <ul>
+                    <li> <a href="#home">Home</a></li>
+                    <li> <a href="#about">About</a></li>
+                    <li><a href="#projects">Project</a></li>
+                    <li> <a href="#contact">Contact me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstsection" id="home">
+            <div class="leftsection">
+                Hello <br> My name is <span class="purple">Kashaf</span>
+                <div>and I am a </div>
+                <span id="element"></span>
+                <p> I am a Bachelor of Computer Science student with an interest in web development and data
+                    technologies.</p>
+            </div>
+            <div class="rightsection picture">
+                <img src="./assets/Kashaf.png" alt="" class=" picture">
+            </div>
+
+        </section>
+        <!-- harry Past Experienece -->
+
+        <hr>
+
+        <!-- or apna  about  -->
+
+        <section class="firstsection" id="about">
+            <div class="leftsection">
+                About <span class="purple">Me</span>
+                <div class="box"></div>
+                <span id="element"></span>
+                <p id="about"> I’m a BSCS student with a strong interest in full-stack web development, focusing on
+                    building clean, responsive frontends and reliable, scalable backend systems using Python. I enjoy
+                    turning ideas into functional web applications with well-structured code and efficient database
+                    design.
+
+
+                    My goal is to grow as a professional Web Developer, with expertise in frontend development,
+                    Python-based backends, and database-driven applications. I’m especially interested in remote and
+                    growth-oriented opportunities where I can continuously learn, collaborate with experienced teams,
+                    and build impactful digital products.</p>
+            </div>
+            <div class="rightsection" id="tech">
+                <div id="tech-heading"> Tech Stack <span class="purple">& Interests:</span>
+                    <div class="box"></div>
+                </div>
+                <ul class="list">
+                    <li> Frontend: HTML5, CSS, Bootstrap, JavaScript</li>
+                    <li> Backend: Python, Flask, Django</li>
+                    <li> Databases: MySQL, PostgreSQL, SQLite</li>
+                    <li> Data Analysis: EDA, Data Wrangling, Data Cleaning, SQL</li>
+                    <li>Extras: API Development, Problem Solving, Continuous Learning</li>
+                </ul>
+                Let’s connect and build meaningful web experiences.
+            </div>
+        </section>
+
+        <!-- apna projects  -->
+        <hr>
+        <section class="secondsection " id="projects">
+            <span></span>
+            <h1>Projects</h1>
+            <div class="box">
+                <div>
+
+                    <div class="vertical-title">
+                        Diet Recommendation System <br>
+                    </div>
+                    <div class="vertical-desc" id="diet_desc">Elevate your health journey with our Diet & Workout
+                        Recommendation System <br>
+                        on Google Gemini Pro! Personalized suggestions based on age, Gender, height, <br>  weight, region,
+                        dietary preferences, allergies, and health conditions.  <br> Optimize your well-being effortlessly!
+                        <br>
+                        Key Features
+                        Personalized recommendations: Generates diet and workout plans <br> customized to individual needs
+                        and preferences. <br>
+                        AI-powered insights: Utilizes Google Gemini Pro's advanced language capabilities <br> to provide
+                        comprehensive and informative recommendations.
+                        User-friendly interface: Streamlined interaction through a simple and intuitive interface.
+                        Technologies Used
+                        Streamlit: Framework for building web applications in Python.
+                        Google Gemini Pro API: Access to Google AI's text-generating capabilities.
+                        Langchain: Library for interacting with Google AI models.
+                        <br>
+                        <br>
+
+                        <a href="https://github.com/kashafnasir/diet_recommendation_system"> View on Github by clicking
+                            Here
+                            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub"
+                                style="width:40px; height:40px; filter: invert(1);"></a>
+                    </div>
+                </div>
+                <div class="vertical"></div>
+                <div>
+
+                    <div class="vertical-title">
+                        Data Visualization of Titanic Dataset <br>
+                    </div>
+                    <div class="vertical-desc">This project performs a comprehensive data visualization of the Titanic
+                        dataset using Python. The goal is to explore passenger demographics, survival rates, and
+                        relationships between key variables to uncover insights and trends.
+                        <h3>Tools Used</h3>
+
+                        Python 3
+                        Pandas – for data manipulation <br>
+                        NumPy – for numerical operations<br>
+                        Matplotlib – for static visualizations<br>
+                        Seaborn – for statistical and aesthetic visualizations <br>
+                        Jupyter Notebook – for interactive coding and visualization <br>
+                        <a href="https://github.com/kashafnasir/CodeAlpha_Data_visualization"> View on Github by
+                            clicking Here <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub"
+                                style="width:40px; height:40px; filter: invert(1);"></a>
+                    </div>
+                </div>
+
+        </section>
+        
+        <hr id="contactwaliline">
+        <section class="firstsection" id="thirdsection" id="contact">
+
+          
+        </section>
+
+        </div> 
+        
+
+            <section id="contact">
+  <h2>Contact Me</h2>
+  <p>Feel free to reach out for internships or professional opportunities.</p>
+
+  <div class="contact-icons">
+    <a href="mailto:kashaftheanalyst@gmail.com" aria-label="Email">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+
+    <a href="https://github.com/kashafnasir" target="_blank" aria-label="GitHub">
+      <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/kashaf-memon/" target="_blank" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+  </div>
+</section>
+
+
+
+
+
+        </section>
+
+
+
+
+
+
+
+    </main>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer.', 'Web Designer', 'Python Developer'],
+            typeSpeed: 50,
+        });
+    </script>
+
+</body>
+
+</html>
